@@ -8,6 +8,7 @@ load on demand. Each skill is a folder with a `SKILL.md`. New skills get added h
 | Skill | What it does |
 | --- | --- |
 | [`prompt-refinery`](./prompt-refinery/SKILL.md) | Turns a hastily typed, sloppy, or vague message into a clear prompt, then offers to run it. Fixes obvious typos in paths and names, but carries keys, hashes, and IDs through byte-for-byte, and asks before guessing on blocking ambiguities. Invoke it explicitly with `/prompt-refinery`; it never loads on its own. |
+| [`farsi-diacritics`](./farsi-diacritics/SKILL.md) | Adds Persian diacritics (اِعراب: zabar, zir, pish, tashdid, tanvin, ezafe) to plain Farsi text so it is easy to pronounce: resolves homographs from context, checks rare words against a 116k-word pronunciation dictionary, and validates that only marks were added. Output is also TTS-safe for Piper/espeak-ng. Loads automatically when you ask for اعراب‌گذاری or vocalized Farsi. |
 
 ## Install
 

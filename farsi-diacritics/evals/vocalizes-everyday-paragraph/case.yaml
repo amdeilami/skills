@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vocalizes-everyday-paragraph
+expected_outcome: |
+  The same paragraph with diacritics added and no letter, space, half-space or punctuation changed. Most words carry their hidden short vowels (رَفتیم، بَچّه‌ها، دَریاچه، نِشَسته، تَعریف), the ezafe is marked where pronounced (کِنارِ دَریاچه، دُورانِ کودَکی‌اَش), and nothing is marked that the letters already spell.
