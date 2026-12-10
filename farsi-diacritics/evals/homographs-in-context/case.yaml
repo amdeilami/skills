@@ -1,0 +1,30 @@
+schema_version: "1.1"
+name: homographs-in-context
+expected_outcome: |
+  Each line comes back with diacritics and no other change (the sentences contain typos and colloquial spellings that must be kept). The homograph in each line gets the reading its context requires (KaamelDict alphabet: a e o short vowels, A i u long, S = sh):
+  1. کرم = karam
+  2. مهر = mohr
+  3. شکر = Sokr
+  4. گل = gol
+  5. مرد = mard
+  6. سر = sar
+  7. کشتی = koSti
+  8. بنا = banA
+  9. کرد = kord
+  10. گرد = gard
+  11. مثل = mesle
+  12. سیر = seyr
+  13. خورد = xord
+  14. بعد = ba?d
+  15. بین = beyn
+  16. تست = tost
+  17. کشت = keSt
+  18. پر = par
+  19. جو = jo (barley, جُو)
+  20. رو = ru
+  21. علم = ?elm
+  22. عمر = ?omr
+  23. روی = ruye
+  24. پست = post
+  25. کمی = kammi
+  26. دور = dor

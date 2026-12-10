@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: vocalizes-classical-poem
+expected_outcome: |
+  The six lines with diacritics and no letter changed, read the classical way:
+  بَنی‌آدَم اَعضای یِکدیگَرَند / که دَر آفَرینِش زِ یِک گُوهَرَند /
+  چو عُضوی بِه دَرد آوَرَد روزگار / دِگَر عُضوها را نَمانَد قَرار /
+  تو کَز مِحنَتِ دیگَران بی‌غَمی / نَشایَد که نامَت نَهَند آدَمی

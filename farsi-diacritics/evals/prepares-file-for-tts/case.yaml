@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: prepares-file-for-tts
+expected_outcome: |
+  story.diacritized.txt holds story.txt with diacritics only, tuned for espeak-ng with the skill's `tts`
+  step: shadda before the vowel on the same letter, ezafe marked (نامۀ خوب، خانۀ کوچکش، کِتابِ تازه‌ای،
+  تاریخِ ایران، گَرمِ او), tanvin in واقِعاً, tashdid in مُعَلِّم, no marks inside words ending in a silent ه or a
+  linking ی (مدرسه، همیشه، صدای) and no vowel on a word-initial alef (از، است).
+context:
+  scaffold_script: place-files.sh
